@@ -7973,6 +7973,23 @@
       "word_count": 1261,
       "filepath": "content/posts/2026-11-28-crossteam-hiring-dashboard-sync-recruiters-managers.md",
       "topic": "Cross\u2011Team Hiring Dashboard: Sync Recruiters & Managers"
+    },
+    {
+      "title": "AI Hiring Platform: Turn Recruiter Data into Manager Insights",
+      "slug": "ai-hiring-platform-turn-recruiter-data-into-manager-insights",
+      "description": "# AI Hiring Platform: Turn Recruiter Data into Manager Insights  \n\nHiring managers at fast\u2011moving startups and mid\u2011sized companies need clear, data\u2011dr...",
+      "pub_date": "2026-11-28",
+      "tags": [],
+      "keywords": [
+        "AI hiring platform",
+        "recruiter productivity",
+        "data-driven hiring decisions",
+        "hiring manager insights",
+        "recruitment workflow"
+      ],
+      "word_count": 1203,
+      "filepath": "content/posts/2026-11-28-ai-hiring-platform-turn-recruiter-data-into-manager-insights.md",
+      "topic": "AI Hiring Platform: Turn Recruiter Data into Manager Insights"
     }
   ],
   "topics_used": [
@@ -8447,8 +8464,9 @@
     "AI Skill Gap Dashboard for Technical Hiring",
     "AI Hiring Platform: Bridging Recruiter\u2011Manager Hand\u2011offs",
     "AI Interviews Unpacked: Transparency Tips for Recruiters",
-    "Cross\u2011Team Hiring Dashboard: Sync Recruiters & Managers"
+    "Cross\u2011Team Hiring Dashboard: Sync Recruiters & Managers",
+    "AI Hiring Platform: Turn Recruiter Data into Manager Insights"
   ],
   "last_updated": "2026-11-28",
-  "total_posts": 472
+  "total_posts": 473
 }
