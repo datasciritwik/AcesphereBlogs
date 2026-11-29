@@ -7990,6 +7990,23 @@
       "word_count": 1203,
       "filepath": "content/posts/2026-11-28-ai-hiring-platform-turn-recruiter-data-into-manager-insights.md",
       "topic": "AI Hiring Platform: Turn Recruiter Data into Manager Insights"
+    },
+    {
+      "title": "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting",
+      "slug": "future-of-hiring-aipowered-careertrajectory-forecasting",
+      "description": "# Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting\n\nHiring managers at scaling startups face a paradox: they need talent **today** but must...",
+      "pub_date": "2026-11-29",
+      "tags": [],
+      "keywords": [
+        "future of hiring",
+        "data-driven hiring decisions",
+        "AI talent acquisition",
+        "competency assessment",
+        "predictive hiring"
+      ],
+      "word_count": 1191,
+      "filepath": "content/posts/2026-11-29-future-of-hiring-aipowered-careertrajectory-forecasting.md",
+      "topic": "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting"
     }
   ],
   "topics_used": [
@@ -8465,8 +8482,9 @@
     "AI Hiring Platform: Bridging Recruiter\u2011Manager Hand\u2011offs",
     "AI Interviews Unpacked: Transparency Tips for Recruiters",
     "Cross\u2011Team Hiring Dashboard: Sync Recruiters & Managers",
-    "AI Hiring Platform: Turn Recruiter Data into Manager Insights"
+    "AI Hiring Platform: Turn Recruiter Data into Manager Insights",
+    "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting"
   ],
-  "last_updated": "2026-11-28",
-  "total_posts": 473
+  "last_updated": "2026-11-29",
+  "total_posts": 474
 }
