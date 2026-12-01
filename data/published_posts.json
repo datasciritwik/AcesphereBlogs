@@ -8007,6 +8007,22 @@
       "word_count": 1191,
       "filepath": "content/posts/2026-11-29-future-of-hiring-aipowered-careertrajectory-forecasting.md",
       "topic": "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting"
+    },
+    {
+      "title": "AI Hiring Platform: Real-Time Upskilling for Growing Teams",
+      "slug": "ai-hiring-platform-real-time-upskilling-for-growing-teams",
+      "description": "# AI Hiring Platform: Real\u2011Time Upskilling for Growing Teams  \n\nIn today\u2019s hyper\u2011competitive talent market, every new hire is a chance to strengthen y...",
+      "pub_date": "2026-12-01",
+      "tags": [],
+      "keywords": [
+        "AI hiring platform",
+        "real-time upskilling",
+        "skill gap analysis",
+        "recruiter productivity"
+      ],
+      "word_count": 1118,
+      "filepath": "content/posts/2026-12-01-ai-hiring-platform-real-time-upskilling-for-growing-teams.md",
+      "topic": "AI Hiring Platform: Real-Time Upskilling for Growing Teams"
     }
   ],
   "topics_used": [
@@ -8483,8 +8499,9 @@
     "AI Interviews Unpacked: Transparency Tips for Recruiters",
     "Cross\u2011Team Hiring Dashboard: Sync Recruiters & Managers",
     "AI Hiring Platform: Turn Recruiter Data into Manager Insights",
-    "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting"
+    "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting",
+    "AI Hiring Platform: Real-Time Upskilling for Growing Teams"
   ],
-  "last_updated": "2026-11-29",
-  "total_posts": 474
+  "last_updated": "2026-12-01",
+  "total_posts": 475
 }
