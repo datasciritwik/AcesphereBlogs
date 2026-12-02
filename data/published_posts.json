@@ -8023,6 +8023,22 @@
       "word_count": 1118,
       "filepath": "content/posts/2026-12-01-ai-hiring-platform-real-time-upskilling-for-growing-teams.md",
       "topic": "AI Hiring Platform: Real-Time Upskilling for Growing Teams"
+    },
+    {
+      "title": "AI Soft\u2011Skill Assessment: Boost New Hire Growth",
+      "slug": "ai-softskill-assessment-boost-new-hire-growth",
+      "description": "# AI Soft\u2011Skill Assessment: Boost New Hire Growth\n\nOrganizations that master the art of continuously developing soft skills see higher engagement, low...",
+      "pub_date": "2026-12-02",
+      "tags": [],
+      "keywords": [
+        "AI soft skill assessment",
+        "post hire performance analytics",
+        "continuous talent development",
+        "new hire skill tracking"
+      ],
+      "word_count": 1133,
+      "filepath": "content/posts/2026-12-02-ai-softskill-assessment-boost-new-hire-growth.md",
+      "topic": "AI Soft\u2011Skill Assessment: Boost New Hire Growth"
     }
   ],
   "topics_used": [
@@ -8500,8 +8516,9 @@
     "Cross\u2011Team Hiring Dashboard: Sync Recruiters & Managers",
     "AI Hiring Platform: Turn Recruiter Data into Manager Insights",
     "Future of Hiring: AI\u2011Powered Career\u2011Trajectory Forecasting",
-    "AI Hiring Platform: Real-Time Upskilling for Growing Teams"
+    "AI Hiring Platform: Real-Time Upskilling for Growing Teams",
+    "AI Soft\u2011Skill Assessment: Boost New Hire Growth"
   ],
-  "last_updated": "2026-12-01",
-  "total_posts": 475
+  "last_updated": "2026-12-02",
+  "total_posts": 476
 }
