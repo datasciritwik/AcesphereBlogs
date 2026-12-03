@@ -8071,6 +8071,23 @@
       "word_count": 1244,
       "filepath": "content/posts/2026-12-03-ai-talent-acquisition-for-dataliteracy-roles.md",
       "topic": "AI Talent Acquisition for Data\u2011Literacy Roles"
+    },
+    {
+      "title": "Quantify Candidate Experience ROI with AI",
+      "slug": "quantify-candidate-experience-roi-with-ai",
+      "description": "# Quantify Candidate Experience ROI with AI  \n\nIn today\u2019s talent\u2011driven market, a smooth, engaging candidate journey is no longer a \u201cnice\u2011to\u2011have\u201d \u2013 i...",
+      "pub_date": "2026-12-03",
+      "tags": [],
+      "keywords": [
+        "candidate experience ROI",
+        "AI hiring analytics",
+        "recruitment metrics",
+        "candidate experience measurement",
+        "AI-driven hiring insights"
+      ],
+      "word_count": 1204,
+      "filepath": "content/posts/2026-12-03-quantify-candidate-experience-roi-with-ai.md",
+      "topic": "Quantify Candidate Experience ROI with AI"
     }
   ],
   "topics_used": [
@@ -8551,8 +8568,9 @@
     "AI Hiring Platform: Real-Time Upskilling for Growing Teams",
     "AI Soft\u2011Skill Assessment: Boost New Hire Growth",
     "Hiring Process Automation ROI: Finance Teams' Secret Weapon",
-    "AI Talent Acquisition for Data\u2011Literacy Roles"
+    "AI Talent Acquisition for Data\u2011Literacy Roles",
+    "Quantify Candidate Experience ROI with AI"
   ],
   "last_updated": "2026-12-03",
-  "total_posts": 478
+  "total_posts": 479
 }
