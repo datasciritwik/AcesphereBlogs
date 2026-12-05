@@ -8088,6 +8088,22 @@
       "word_count": 1204,
       "filepath": "content/posts/2026-12-03-quantify-candidate-experience-roi-with-ai.md",
       "topic": "Quantify Candidate Experience ROI with AI"
+    },
+    {
+      "title": "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays",
+      "slug": "ai-scheduling-for-global-hiring-beat-timezone-delays",
+      "description": "# AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays  \n\nRecruiters and HR teams spend countless hours juggling calendars, converting time zones, a...",
+      "pub_date": "2026-12-05",
+      "tags": [],
+      "keywords": [
+        "hiring automation",
+        "remote hiring best practices",
+        "recruiter productivity tips",
+        "AI hiring platform"
+      ],
+      "word_count": 1393,
+      "filepath": "content/posts/2026-12-05-ai-scheduling-for-global-hiring-beat-timezone-delays.md",
+      "topic": "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays"
     }
   ],
   "topics_used": [
@@ -8569,8 +8585,9 @@
     "AI Soft\u2011Skill Assessment: Boost New Hire Growth",
     "Hiring Process Automation ROI: Finance Teams' Secret Weapon",
     "AI Talent Acquisition for Data\u2011Literacy Roles",
-    "Quantify Candidate Experience ROI with AI"
+    "Quantify Candidate Experience ROI with AI",
+    "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays"
   ],
-  "last_updated": "2026-12-03",
-  "total_posts": 479
+  "last_updated": "2026-12-05",
+  "total_posts": 480
 }
