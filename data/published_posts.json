@@ -8104,6 +8104,23 @@
       "word_count": 1393,
       "filepath": "content/posts/2026-12-05-ai-scheduling-for-global-hiring-beat-timezone-delays.md",
       "topic": "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays"
+    },
+    {
+      "title": "AI Talent Acquisition: Hire AI Engineers Efficiently",
+      "slug": "ai-talent-acquisition-hire-ai-engineers-efficiently",
+      "description": "# AI Talent Acquisition: Hire AI Engineers Efficiently  \n\nRecruiters at fast\u2011growing startups and mid\u2011size tech firms face a paradox: the demand for A...",
+      "pub_date": "2026-12-06",
+      "tags": [],
+      "keywords": [
+        "AI talent acquisition",
+        "hiring AI engineers",
+        "AI recruiting tools",
+        "technical assessments AI",
+        "AI hiring platform"
+      ],
+      "word_count": 1243,
+      "filepath": "content/posts/2026-12-06-ai-talent-acquisition-hire-ai-engineers-efficiently.md",
+      "topic": "AI Talent Acquisition: Hire AI Engineers Efficiently"
     }
   ],
   "topics_used": [
@@ -8586,8 +8603,9 @@
     "Hiring Process Automation ROI: Finance Teams' Secret Weapon",
     "AI Talent Acquisition for Data\u2011Literacy Roles",
     "Quantify Candidate Experience ROI with AI",
-    "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays"
+    "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays",
+    "AI Talent Acquisition: Hire AI Engineers Efficiently"
   ],
-  "last_updated": "2026-12-05",
-  "total_posts": 480
+  "last_updated": "2026-12-06",
+  "total_posts": 481
 }
