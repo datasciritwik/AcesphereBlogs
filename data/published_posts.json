@@ -8121,6 +8121,23 @@
       "word_count": 1243,
       "filepath": "content/posts/2026-12-06-ai-talent-acquisition-hire-ai-engineers-efficiently.md",
       "topic": "AI Talent Acquisition: Hire AI Engineers Efficiently"
+    },
+    {
+      "title": "Future\u2011Proof Hiring: AI Predicts Role Evolution",
+      "slug": "futureproof-hiring-ai-predicts-role-evolution",
+      "description": "# Future\u2011Proof Hiring: AI Predicts Role Evolution  \n\nIn a fast\u2011moving startup environment, hiring the right talent today is only half the battle\u2014you a...",
+      "pub_date": "2026-12-08",
+      "tags": [],
+      "keywords": [
+        "future of recruitment",
+        "AI talent acquisition",
+        "role evolution",
+        "skill forecasting",
+        "future\u2011proof hiring"
+      ],
+      "word_count": 1425,
+      "filepath": "content/posts/2026-12-08-futureproof-hiring-ai-predicts-role-evolution.md",
+      "topic": "Future\u2011Proof Hiring: AI Predicts Role Evolution"
     }
   ],
   "topics_used": [
@@ -8604,8 +8621,9 @@
     "AI Talent Acquisition for Data\u2011Literacy Roles",
     "Quantify Candidate Experience ROI with AI",
     "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays",
-    "AI Talent Acquisition: Hire AI Engineers Efficiently"
+    "AI Talent Acquisition: Hire AI Engineers Efficiently",
+    "Future\u2011Proof Hiring: AI Predicts Role Evolution"
   ],
-  "last_updated": "2026-12-06",
-  "total_posts": 481
+  "last_updated": "2026-12-08",
+  "total_posts": 482
 }
