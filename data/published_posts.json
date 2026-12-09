@@ -8138,6 +8138,23 @@
       "word_count": 1425,
       "filepath": "content/posts/2026-12-08-futureproof-hiring-ai-predicts-role-evolution.md",
       "topic": "Future\u2011Proof Hiring: AI Predicts Role Evolution"
+    },
+    {
+      "title": "AI-Driven Employer Branding: Sync Jobs, Ads & Experience",
+      "slug": "ai-driven-employer-branding-sync-jobs-ads-experience",
+      "description": "# AI-Driven Employer Branding: Sync Jobs, Ads & Experience  \n\nIn today\u2019s talent\u2011driven market, a fragmented employer brand can cost you top candidates...",
+      "pub_date": "2026-12-09",
+      "tags": [],
+      "keywords": [
+        "AI employer branding",
+        "candidate experience",
+        "job description optimization",
+        "recruitment analytics",
+        "AI hiring"
+      ],
+      "word_count": 1296,
+      "filepath": "content/posts/2026-12-09-ai-driven-employer-branding-sync-jobs-ads-experience.md",
+      "topic": "AI-Driven Employer Branding: Sync Jobs, Ads & Experience"
     }
   ],
   "topics_used": [
@@ -8622,8 +8639,9 @@
     "Quantify Candidate Experience ROI with AI",
     "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays",
     "AI Talent Acquisition: Hire AI Engineers Efficiently",
-    "Future\u2011Proof Hiring: AI Predicts Role Evolution"
+    "Future\u2011Proof Hiring: AI Predicts Role Evolution",
+    "AI-Driven Employer Branding: Sync Jobs, Ads & Experience"
   ],
-  "last_updated": "2026-12-08",
-  "total_posts": 482
+  "last_updated": "2026-12-09",
+  "total_posts": 483
 }
