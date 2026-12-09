@@ -8155,6 +8155,23 @@
       "word_count": 1296,
       "filepath": "content/posts/2026-12-09-ai-driven-employer-branding-sync-jobs-ads-experience.md",
       "topic": "AI-Driven Employer Branding: Sync Jobs, Ads & Experience"
+    },
+    {
+      "title": "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue",
+      "slug": "recruitment-analytics-measuring-softskill-roi-on-revenue",
+      "description": "# Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue\n\nIn today\u2019s data\u2011driven enterprises, hiring decisions are expected to deliver measurable...",
+      "pub_date": "2026-12-09",
+      "tags": [],
+      "keywords": [
+        "recruitment analytics",
+        "soft skill ROI",
+        "machine learning hiring",
+        "employee performance prediction",
+        "revenue impact hiring"
+      ],
+      "word_count": 1205,
+      "filepath": "content/posts/2026-12-09-recruitment-analytics-measuring-softskill-roi-on-revenue.md",
+      "topic": "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue"
     }
   ],
   "topics_used": [
@@ -8640,8 +8657,9 @@
     "AI Scheduling for Global Hiring: Beat Time\u2011Zone Delays",
     "AI Talent Acquisition: Hire AI Engineers Efficiently",
     "Future\u2011Proof Hiring: AI Predicts Role Evolution",
-    "AI-Driven Employer Branding: Sync Jobs, Ads & Experience"
+    "AI-Driven Employer Branding: Sync Jobs, Ads & Experience",
+    "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue"
   ],
   "last_updated": "2026-12-09",
-  "total_posts": 483
+  "total_posts": 484
 }
