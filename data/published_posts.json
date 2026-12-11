@@ -8189,6 +8189,22 @@
       "word_count": 1343,
       "filepath": "content/posts/2026-12-11-aipowered-hiring-funnel-aligned-with-business-okrs.md",
       "topic": "AI\u2011Powered Hiring Funnel Aligned with Business OKRs"
+    },
+    {
+      "title": "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One",
+      "slug": "ai-hiring-automation-from-prehire-tests-to-dayone",
+      "description": "# AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One  \n\nIn fast\u2011growing startups, every hiring decision ripples through product cycles, customer exp...",
+      "pub_date": "2026-12-11",
+      "tags": [],
+      "keywords": [
+        "hiring automation",
+        "candidate screening automation",
+        "pre\u2011hire testing",
+        "new hire onboarding"
+      ],
+      "word_count": 1180,
+      "filepath": "content/posts/2026-12-11-ai-hiring-automation-from-prehire-tests-to-dayone.md",
+      "topic": "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One"
     }
   ],
   "topics_used": [
@@ -8676,8 +8692,9 @@
     "Future\u2011Proof Hiring: AI Predicts Role Evolution",
     "AI-Driven Employer Branding: Sync Jobs, Ads & Experience",
     "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue",
-    "AI\u2011Powered Hiring Funnel Aligned with Business OKRs"
+    "AI\u2011Powered Hiring Funnel Aligned with Business OKRs",
+    "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One"
   ],
   "last_updated": "2026-12-11",
-  "total_posts": 485
+  "total_posts": 486
 }
