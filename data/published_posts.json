@@ -8172,6 +8172,23 @@
       "word_count": 1205,
       "filepath": "content/posts/2026-12-09-recruitment-analytics-measuring-softskill-roi-on-revenue.md",
       "topic": "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue"
+    },
+    {
+      "title": "AI\u2011Powered Hiring Funnel Aligned with Business OKRs",
+      "slug": "aipowered-hiring-funnel-aligned-with-business-okrs",
+      "description": "# AI\u2011Powered Hiring Funnel Aligned with Business OKRs\n\nIn today\u2019s hyper\u2011competitive talent market, hiring is no longer a back\u2011office function\u2014it\u2019s a d...",
+      "pub_date": "2026-12-11",
+      "tags": [],
+      "keywords": [
+        "hiring funnel optimization",
+        "data-driven hiring decisions",
+        "recruiter efficiency tools",
+        "AI hiring platform",
+        "business OKRs"
+      ],
+      "word_count": 1343,
+      "filepath": "content/posts/2026-12-11-aipowered-hiring-funnel-aligned-with-business-okrs.md",
+      "topic": "AI\u2011Powered Hiring Funnel Aligned with Business OKRs"
     }
   ],
   "topics_used": [
@@ -8658,8 +8675,9 @@
     "AI Talent Acquisition: Hire AI Engineers Efficiently",
     "Future\u2011Proof Hiring: AI Predicts Role Evolution",
     "AI-Driven Employer Branding: Sync Jobs, Ads & Experience",
-    "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue"
+    "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue",
+    "AI\u2011Powered Hiring Funnel Aligned with Business OKRs"
   ],
-  "last_updated": "2026-12-09",
-  "total_posts": 484
+  "last_updated": "2026-12-11",
+  "total_posts": 485
 }
