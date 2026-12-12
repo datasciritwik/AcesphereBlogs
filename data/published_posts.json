@@ -8205,6 +8205,23 @@
       "word_count": 1180,
       "filepath": "content/posts/2026-12-11-ai-hiring-automation-from-prehire-tests-to-dayone.md",
       "topic": "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One"
+    },
+    {
+      "title": "AI Hiring: Cut First\u2011Week Attrition with Smart Onboarding",
+      "slug": "ai-hiring-cut-firstweek-attrition-with-smart-onboarding",
+      "description": "# AI Hiring: Cut First\u2011Week Attrition with Smart Onboarding  \n\nNew\u2011hire turnover in the first week is more than an embarrassing statistic\u2014it\u2019s a hidde...",
+      "pub_date": "2026-12-12",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "first week attrition",
+        "onboarding analytics",
+        "hiring automation",
+        "employee retention"
+      ],
+      "word_count": 1175,
+      "filepath": "content/posts/2026-12-12-ai-hiring-cut-firstweek-attrition-with-smart-onboarding.md",
+      "topic": "AI Hiring: Cut First\u2011Week Attrition with Smart Onboarding"
     }
   ],
   "topics_used": [
@@ -8693,8 +8710,9 @@
     "AI-Driven Employer Branding: Sync Jobs, Ads & Experience",
     "Recruitment Analytics: Measuring Soft\u2011Skill ROI on Revenue",
     "AI\u2011Powered Hiring Funnel Aligned with Business OKRs",
-    "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One"
+    "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One",
+    "AI Hiring: Cut First\u2011Week Attrition with Smart Onboarding"
   ],
-  "last_updated": "2026-12-11",
-  "total_posts": 486
+  "last_updated": "2026-12-12",
+  "total_posts": 487
 }
