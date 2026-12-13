@@ -8239,6 +8239,23 @@
       "word_count": 1304,
       "filepath": "content/posts/2026-12-12-ai-optimized-recruitment-budget-for-startups.md",
       "topic": "AI-Optimized Recruitment Budget for Startups"
+    },
+    {
+      "title": "AI Hiring: Personalizing the First 90 Days with Data",
+      "slug": "ai-hiring-personalizing-the-first-90-days-with-data",
+      "description": "# AI Hiring: Personalizing the First 90 Days with Data  \n\nIn today\u2019s talent\u2011driven market, the first three months on the job can make or break a new h...",
+      "pub_date": "2026-12-13",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "personalized onboarding",
+        "data-driven onboarding",
+        "new hire productivity",
+        "hiring automation"
+      ],
+      "word_count": 1237,
+      "filepath": "content/posts/2026-12-13-ai-hiring-personalizing-the-first-90-days-with-data.md",
+      "topic": "AI Hiring: Personalizing the First 90 Days with Data"
     }
   ],
   "topics_used": [
@@ -8729,8 +8746,9 @@
     "AI\u2011Powered Hiring Funnel Aligned with Business OKRs",
     "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One",
     "AI Hiring: Cut First\u2011Week Attrition with Smart Onboarding",
-    "AI-Optimized Recruitment Budget for Startups"
+    "AI-Optimized Recruitment Budget for Startups",
+    "AI Hiring: Personalizing the First 90 Days with Data"
   ],
-  "last_updated": "2026-12-12",
-  "total_posts": 488
+  "last_updated": "2026-12-13",
+  "total_posts": 489
 }
