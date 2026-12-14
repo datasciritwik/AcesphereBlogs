@@ -8256,6 +8256,23 @@
       "word_count": 1237,
       "filepath": "content/posts/2026-12-13-ai-hiring-personalizing-the-first-90-days-with-data.md",
       "topic": "AI Hiring: Personalizing the First 90 Days with Data"
+    },
+    {
+      "title": "AI Recruiter Efficiency Tools to Prevent Burnout",
+      "slug": "ai-recruiter-efficiency-tools-to-prevent-burnout",
+      "description": "# AI Recruiter Efficiency Tools to Prevent Burnout  \n\nRecruiters today juggle dozens of candidates, interview logistics, and endless admin\u2014tasks that...",
+      "pub_date": "2026-12-14",
+      "tags": [],
+      "keywords": [
+        "recruiter efficiency tools",
+        "burnout prevention",
+        "AI workload management",
+        "recruiter productivity",
+        "hiring automation"
+      ],
+      "word_count": 1118,
+      "filepath": "content/posts/2026-12-14-ai-recruiter-efficiency-tools-to-prevent-burnout.md",
+      "topic": "AI Recruiter Efficiency Tools to Prevent Burnout"
     }
   ],
   "topics_used": [
@@ -8747,8 +8764,9 @@
     "AI Hiring Automation: From Pre\u2011Hire Tests to Day\u2011One",
     "AI Hiring: Cut First\u2011Week Attrition with Smart Onboarding",
     "AI-Optimized Recruitment Budget for Startups",
-    "AI Hiring: Personalizing the First 90 Days with Data"
+    "AI Hiring: Personalizing the First 90 Days with Data",
+    "AI Recruiter Efficiency Tools to Prevent Burnout"
   ],
-  "last_updated": "2026-12-13",
-  "total_posts": 489
+  "last_updated": "2026-12-14",
+  "total_posts": 490
 }
