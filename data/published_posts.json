@@ -8290,6 +8290,23 @@
       "word_count": 1196,
       "filepath": "content/posts/2026-12-15-ai-hiring-aligns-talent-with-your-product-roadmap.md",
       "topic": "AI Hiring Aligns Talent with Your Product Roadmap"
+    },
+    {
+      "title": "Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack",
+      "slug": "seamlessly-merge-ai-hiring-tech-with-your-legacy-hr-stack",
+      "description": "# Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack  \n\nIntegrating an **AI hiring platform** into an existing **HR tech stack** can feel like...",
+      "pub_date": "2026-12-16",
+      "tags": [],
+      "keywords": [
+        "AI hiring platform",
+        "HR tech stack",
+        "hiring automation",
+        "legacy HR systems",
+        "integration challenges"
+      ],
+      "word_count": 1241,
+      "filepath": "content/posts/2026-12-16-seamlessly-merge-ai-hiring-tech-with-your-legacy-hr-stack.md",
+      "topic": "Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack"
     }
   ],
   "topics_used": [
@@ -8783,8 +8800,9 @@
     "AI-Optimized Recruitment Budget for Startups",
     "AI Hiring: Personalizing the First 90 Days with Data",
     "AI Recruiter Efficiency Tools to Prevent Burnout",
-    "AI Hiring Aligns Talent with Your Product Roadmap"
+    "AI Hiring Aligns Talent with Your Product Roadmap",
+    "Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack"
   ],
-  "last_updated": "2026-12-15",
-  "total_posts": 491
+  "last_updated": "2026-12-16",
+  "total_posts": 492
 }
