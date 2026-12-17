@@ -8323,6 +8323,23 @@
       "word_count": 1090,
       "filepath": "content/posts/2026-12-16-ai-hiring-metrics-ceos-trust-for-board-decisions.md",
       "topic": "AI Hiring Metrics CEOs Trust for Board Decisions"
+    },
+    {
+      "title": "Predicting Customer Success Star Hires with AI",
+      "slug": "predicting-customer-success-star-hires-with-ai",
+      "description": "# Predicting Customer Success Star Hires with AI\n\nHiring the right Customer Success Managers (CSMs) isn\u2019t just about filling a seat\u2014it\u2019s a direct leve...",
+      "pub_date": "2026-12-17",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "customer success hiring",
+        "predictive hiring",
+        "pre\u2011hire testing",
+        "recruiter efficiency tools"
+      ],
+      "word_count": 1238,
+      "filepath": "content/posts/2026-12-17-predicting-customer-success-star-hires-with-ai.md",
+      "topic": "Predicting Customer Success Star Hires with AI"
     }
   ],
   "topics_used": [
@@ -8818,8 +8835,9 @@
     "AI Recruiter Efficiency Tools to Prevent Burnout",
     "AI Hiring Aligns Talent with Your Product Roadmap",
     "Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack",
-    "AI Hiring Metrics CEOs Trust for Board Decisions"
+    "AI Hiring Metrics CEOs Trust for Board Decisions",
+    "Predicting Customer Success Star Hires with AI"
   ],
-  "last_updated": "2026-12-16",
-  "total_posts": 493
+  "last_updated": "2026-12-17",
+  "total_posts": 494
 }
