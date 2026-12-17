@@ -8340,6 +8340,23 @@
       "word_count": 1238,
       "filepath": "content/posts/2026-12-17-predicting-customer-success-star-hires-with-ai.md",
       "topic": "Predicting Customer Success Star Hires with AI"
+    },
+    {
+      "title": "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time",
+      "slug": "ai-hiring-forecast-cut-new-hire-rampup-time",
+      "description": "# AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time  \n\nNew\u2011hire ramp\u2011up is a hidden drain on growth\u2011focused startups and mid\u2011size firms.\u202fBy leveraging pre...",
+      "pub_date": "2026-12-17",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "predictive hiring",
+        "new hire productivity",
+        "time to productivity",
+        "data-driven hiring decisions"
+      ],
+      "word_count": 1192,
+      "filepath": "content/posts/2026-12-17-ai-hiring-forecast-cut-new-hire-rampup-time.md",
+      "topic": "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time"
     }
   ],
   "topics_used": [
@@ -8836,8 +8853,9 @@
     "AI Hiring Aligns Talent with Your Product Roadmap",
     "Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack",
     "AI Hiring Metrics CEOs Trust for Board Decisions",
-    "Predicting Customer Success Star Hires with AI"
+    "Predicting Customer Success Star Hires with AI",
+    "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time"
   ],
   "last_updated": "2026-12-17",
-  "total_posts": 494
+  "total_posts": 495
 }
