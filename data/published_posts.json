@@ -8357,6 +8357,23 @@
       "word_count": 1192,
       "filepath": "content/posts/2026-12-17-ai-hiring-forecast-cut-new-hire-rampup-time.md",
       "topic": "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time"
+    },
+    {
+      "title": "AI Hiring Integration: Syncing with Your HR Tech Stack",
+      "slug": "ai-hiring-integration-syncing-with-your-hr-tech-stack",
+      "description": "# AI Hiring Integration: Syncing with Your HR Tech Stack  \n\nIntegrating AI hiring tools into an existing HR tech stack can transform a mid\u2011size firm\u2019s...",
+      "pub_date": "2026-12-18",
+      "tags": [],
+      "keywords": [
+        "HR tech stack",
+        "hiring automation",
+        "enterprise recruitment automation",
+        "data-driven hiring decisions",
+        "AI hiring integration"
+      ],
+      "word_count": 1449,
+      "filepath": "content/posts/2026-12-18-ai-hiring-integration-syncing-with-your-hr-tech-stack.md",
+      "topic": "AI Hiring Integration: Syncing with Your HR Tech Stack"
     }
   ],
   "topics_used": [
@@ -8854,8 +8871,9 @@
     "Seamlessly Merge AI Hiring Tech with Your Legacy HR Stack",
     "AI Hiring Metrics CEOs Trust for Board Decisions",
     "Predicting Customer Success Star Hires with AI",
-    "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time"
+    "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time",
+    "AI Hiring Integration: Syncing with Your HR Tech Stack"
   ],
-  "last_updated": "2026-12-17",
-  "total_posts": 495
+  "last_updated": "2026-12-18",
+  "total_posts": 496
 }
