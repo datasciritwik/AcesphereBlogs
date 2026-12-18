@@ -8390,6 +8390,22 @@
       "word_count": 1145,
       "filepath": "content/posts/2026-12-18-virtual-interview-ai-realtime-candidate-energy-score.md",
       "topic": "Virtual Interview AI: Real\u2011Time Candidate Energy Score"
+    },
+    {
+      "title": "Boost Recruiter Productivity with AI Calendar Sync",
+      "slug": "boost-recruiter-productivity-with-ai-calendar-sync",
+      "description": "# Boost Recruiter Productivity with AI Calendar Sync\n\nRecruiters and hiring managers spend a disproportionate amount of their day juggling emails, che...",
+      "pub_date": "2026-12-18",
+      "tags": [],
+      "keywords": [
+        "recruiter productivity tips",
+        "hiring automation",
+        "AI calendar sync",
+        "recruiter workflow optimization"
+      ],
+      "word_count": 1243,
+      "filepath": "content/posts/2026-12-18-boost-recruiter-productivity-with-ai-calendar-sync.md",
+      "topic": "Boost Recruiter Productivity with AI Calendar Sync"
     }
   ],
   "topics_used": [
@@ -8889,8 +8905,9 @@
     "Predicting Customer Success Star Hires with AI",
     "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time",
     "AI Hiring Integration: Syncing with Your HR Tech Stack",
-    "Virtual Interview AI: Real\u2011Time Candidate Energy Score"
+    "Virtual Interview AI: Real\u2011Time Candidate Energy Score",
+    "Boost Recruiter Productivity with AI Calendar Sync"
   ],
   "last_updated": "2026-12-18",
-  "total_posts": 497
+  "total_posts": 498
 }
