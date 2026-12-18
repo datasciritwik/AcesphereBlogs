@@ -8374,6 +8374,22 @@
       "word_count": 1449,
       "filepath": "content/posts/2026-12-18-ai-hiring-integration-syncing-with-your-hr-tech-stack.md",
       "topic": "AI Hiring Integration: Syncing with Your HR Tech Stack"
+    },
+    {
+      "title": "Virtual Interview AI: Real\u2011Time Candidate Energy Score",
+      "slug": "virtual-interview-ai-realtime-candidate-energy-score",
+      "description": "# Virtual Interview AI: Real\u2011Time Candidate Energy Score  \n\nIn today\u2019s fast\u2011paced talent market, recruiters need more than a r\u00e9sum\u00e9 to predict success...",
+      "pub_date": "2026-12-18",
+      "tags": [],
+      "keywords": [
+        "virtual interview AI",
+        "candidate energy assessment",
+        "real-time interview analytics",
+        "candidate engagement metrics"
+      ],
+      "word_count": 1145,
+      "filepath": "content/posts/2026-12-18-virtual-interview-ai-realtime-candidate-energy-score.md",
+      "topic": "Virtual Interview AI: Real\u2011Time Candidate Energy Score"
     }
   ],
   "topics_used": [
@@ -8872,8 +8888,9 @@
     "AI Hiring Metrics CEOs Trust for Board Decisions",
     "Predicting Customer Success Star Hires with AI",
     "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time",
-    "AI Hiring Integration: Syncing with Your HR Tech Stack"
+    "AI Hiring Integration: Syncing with Your HR Tech Stack",
+    "Virtual Interview AI: Real\u2011Time Candidate Energy Score"
   ],
   "last_updated": "2026-12-18",
-  "total_posts": 496
+  "total_posts": 497
 }
