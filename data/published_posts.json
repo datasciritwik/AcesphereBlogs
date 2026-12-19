@@ -8406,6 +8406,22 @@
       "word_count": 1243,
       "filepath": "content/posts/2026-12-18-boost-recruiter-productivity-with-ai-calendar-sync.md",
       "topic": "Boost Recruiter Productivity with AI Calendar Sync"
+    },
+    {
+      "title": "AI Interview Heatmap: Visualizing Candidate Experience Gaps",
+      "slug": "ai-interview-heatmap-visualizing-candidate-experience-gaps",
+      "description": "# AI Interview Heatmap: Visualizing Candidate Experience Gaps  \n\nRecruiters who can instantly see where candidates stumble, feel stressed, or disengag...",
+      "pub_date": "2026-12-19",
+      "tags": [],
+      "keywords": [
+        "AI interview",
+        "recruitment analytics",
+        "candidate experience",
+        "interview intelligence"
+      ],
+      "word_count": 1214,
+      "filepath": "content/posts/2026-12-19-ai-interview-heatmap-visualizing-candidate-experience-gaps.md",
+      "topic": "AI Interview Heatmap: Visualizing Candidate Experience Gaps"
     }
   ],
   "topics_used": [
@@ -8906,8 +8922,9 @@
     "AI Hiring Forecast: Cut New Hire Ramp\u2011Up Time",
     "AI Hiring Integration: Syncing with Your HR Tech Stack",
     "Virtual Interview AI: Real\u2011Time Candidate Energy Score",
-    "Boost Recruiter Productivity with AI Calendar Sync"
+    "Boost Recruiter Productivity with AI Calendar Sync",
+    "AI Interview Heatmap: Visualizing Candidate Experience Gaps"
   ],
-  "last_updated": "2026-12-18",
-  "total_posts": 498
+  "last_updated": "2026-12-19",
+  "total_posts": 499
 }
