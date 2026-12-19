@@ -8422,6 +8422,23 @@
       "word_count": 1214,
       "filepath": "content/posts/2026-12-19-ai-interview-heatmap-visualizing-candidate-experience-gaps.md",
       "topic": "AI Interview Heatmap: Visualizing Candidate Experience Gaps"
+    },
+    {
+      "title": "AI Talent Market Intelligence: Proactive Workforce Planning",
+      "slug": "ai-talent-market-intelligence-proactive-workforce-planning",
+      "description": "# AI Talent Market Intelligence: Proactive Workforce Planning\n\nIn today\u2019s hyper\u2011competitive talent landscape, fast\u2011growing startups can\u2019t afford to tr...",
+      "pub_date": "2026-12-19",
+      "tags": [],
+      "keywords": [
+        "AI talent market intelligence",
+        "workforce planning",
+        "proactive hiring",
+        "talent market analytics",
+        "scaling hiring operations"
+      ],
+      "word_count": 1243,
+      "filepath": "content/posts/2026-12-19-ai-talent-market-intelligence-proactive-workforce-planning.md",
+      "topic": "AI Talent Market Intelligence: Proactive Workforce Planning"
     }
   ],
   "topics_used": [
@@ -8923,8 +8940,9 @@
     "AI Hiring Integration: Syncing with Your HR Tech Stack",
     "Virtual Interview AI: Real\u2011Time Candidate Energy Score",
     "Boost Recruiter Productivity with AI Calendar Sync",
-    "AI Interview Heatmap: Visualizing Candidate Experience Gaps"
+    "AI Interview Heatmap: Visualizing Candidate Experience Gaps",
+    "AI Talent Market Intelligence: Proactive Workforce Planning"
   ],
   "last_updated": "2026-12-19",
-  "total_posts": 499
+  "total_posts": 500
 }
