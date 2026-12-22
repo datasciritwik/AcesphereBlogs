@@ -8439,6 +8439,22 @@
       "word_count": 1243,
       "filepath": "content/posts/2026-12-19-ai-talent-market-intelligence-proactive-workforce-planning.md",
       "topic": "AI Talent Market Intelligence: Proactive Workforce Planning"
+    },
+    {
+      "title": "AI for Technical Hiring: Boosting Engineer Quality & Speed",
+      "slug": "ai-for-technical-hiring-boosting-engineer-quality-speed",
+      "description": "# AI for Technical Hiring: Boosting Engineer Quality & Speed  \n\nIn today\u2019s hyper\u2011competitive talent market, CTOs need a hiring engine that delivers *h...",
+      "pub_date": "2026-12-22",
+      "tags": [],
+      "keywords": [
+        "AI for technical hiring",
+        "technical hiring automation",
+        "engineer assessment AI",
+        "predictive hiring analytics"
+      ],
+      "word_count": 1155,
+      "filepath": "content/posts/2026-12-22-ai-for-technical-hiring-boosting-engineer-quality-speed.md",
+      "topic": "AI for Technical Hiring: Boosting Engineer Quality & Speed"
     }
   ],
   "topics_used": [
@@ -8941,8 +8957,9 @@
     "Virtual Interview AI: Real\u2011Time Candidate Energy Score",
     "Boost Recruiter Productivity with AI Calendar Sync",
     "AI Interview Heatmap: Visualizing Candidate Experience Gaps",
-    "AI Talent Market Intelligence: Proactive Workforce Planning"
+    "AI Talent Market Intelligence: Proactive Workforce Planning",
+    "AI for Technical Hiring: Boosting Engineer Quality & Speed"
   ],
-  "last_updated": "2026-12-19",
-  "total_posts": 500
+  "last_updated": "2026-12-22",
+  "total_posts": 501
 }
