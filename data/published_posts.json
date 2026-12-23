@@ -8489,6 +8489,22 @@
       "word_count": 1507,
       "filepath": "content/posts/2026-12-23-ai-hiring-for-knowledge-workers-measuring-cognitive-fit.md",
       "topic": "AI Hiring for Knowledge Workers: Measuring Cognitive Fit"
+    },
+    {
+      "title": "AI Hiring for Product Roadmap Alignment",
+      "slug": "ai-hiring-for-product-roadmap-alignment",
+      "description": "# AI Hiring for Product Roadmap Alignment  \n\nFounders and product managers who can turn a shifting product roadmap into a precise hiring plan gain a d...",
+      "pub_date": "2026-12-23",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "product roadmap alignment",
+        "skill evaluation",
+        "data-driven hiring decisions"
+      ],
+      "word_count": 1247,
+      "filepath": "content/posts/2026-12-23-ai-hiring-for-product-roadmap-alignment.md",
+      "topic": "AI Hiring for Product Roadmap Alignment"
     }
   ],
   "topics_used": [
@@ -8994,8 +9010,9 @@
     "AI Talent Market Intelligence: Proactive Workforce Planning",
     "AI for Technical Hiring: Boosting Engineer Quality & Speed",
     "AI Competency Assessment: Boost Mid\u2011Size Hiring",
-    "AI Hiring for Knowledge Workers: Measuring Cognitive Fit"
+    "AI Hiring for Knowledge Workers: Measuring Cognitive Fit",
+    "AI Hiring for Product Roadmap Alignment"
   ],
   "last_updated": "2026-12-23",
-  "total_posts": 503
+  "total_posts": 504
 }
