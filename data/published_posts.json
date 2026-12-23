@@ -8472,6 +8472,23 @@
       "word_count": 1134,
       "filepath": "content/posts/2026-12-22-ai-competency-assessment-boost-midsize-hiring.md",
       "topic": "AI Competency Assessment: Boost Mid\u2011Size Hiring"
+    },
+    {
+      "title": "AI Hiring for Knowledge Workers: Measuring Cognitive Fit",
+      "slug": "ai-hiring-for-knowledge-workers-measuring-cognitive-fit",
+      "description": "# AI Hiring for Knowledge Workers: Measuring Cognitive Fit  \n\nHiring managers and founders of mid\u2011sized companies face a paradox: the talent pool is r...",
+      "pub_date": "2026-12-23",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "cognitive fit assessment",
+        "knowledge worker hiring",
+        "skill-based screening",
+        "recruiter productivity"
+      ],
+      "word_count": 1507,
+      "filepath": "content/posts/2026-12-23-ai-hiring-for-knowledge-workers-measuring-cognitive-fit.md",
+      "topic": "AI Hiring for Knowledge Workers: Measuring Cognitive Fit"
     }
   ],
   "topics_used": [
@@ -8976,8 +8993,9 @@
     "AI Interview Heatmap: Visualizing Candidate Experience Gaps",
     "AI Talent Market Intelligence: Proactive Workforce Planning",
     "AI for Technical Hiring: Boosting Engineer Quality & Speed",
-    "AI Competency Assessment: Boost Mid\u2011Size Hiring"
+    "AI Competency Assessment: Boost Mid\u2011Size Hiring",
+    "AI Hiring for Knowledge Workers: Measuring Cognitive Fit"
   ],
-  "last_updated": "2026-12-22",
-  "total_posts": 502
+  "last_updated": "2026-12-23",
+  "total_posts": 503
 }
