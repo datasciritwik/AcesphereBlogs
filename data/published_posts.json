@@ -8522,6 +8522,23 @@
       "word_count": 1257,
       "filepath": "content/posts/2026-12-24-ai-powered-culture-fit-for-remote-teams-a-hiring-blueprint.md",
       "topic": "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint"
+    },
+    {
+      "title": "AI Recruiter Efficiency Tools: Balancing Workloads",
+      "slug": "ai-recruiter-efficiency-tools-balancing-workloads",
+      "description": "# AI Recruiter Efficiency Tools: Balancing Workloads  \n\nRecruiters at fast\u2011growing startups are constantly juggling multiple hiring campaigns, intervi...",
+      "pub_date": "2026-12-24",
+      "tags": [],
+      "keywords": [
+        "recruiter efficiency tools",
+        "hiring automation",
+        "recruiter burnout",
+        "workload balancing",
+        "AI hiring dashboard"
+      ],
+      "word_count": 1185,
+      "filepath": "content/posts/2026-12-24-ai-recruiter-efficiency-tools-balancing-workloads.md",
+      "topic": "AI Recruiter Efficiency Tools: Balancing Workloads"
     }
   ],
   "topics_used": [
@@ -9029,8 +9046,9 @@
     "AI Competency Assessment: Boost Mid\u2011Size Hiring",
     "AI Hiring for Knowledge Workers: Measuring Cognitive Fit",
     "AI Hiring for Product Roadmap Alignment",
-    "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint"
+    "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint",
+    "AI Recruiter Efficiency Tools: Balancing Workloads"
   ],
   "last_updated": "2026-12-24",
-  "total_posts": 505
+  "total_posts": 506
 }
