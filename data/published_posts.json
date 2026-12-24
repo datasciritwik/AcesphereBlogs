@@ -8505,6 +8505,23 @@
       "word_count": 1247,
       "filepath": "content/posts/2026-12-23-ai-hiring-for-product-roadmap-alignment.md",
       "topic": "AI Hiring for Product Roadmap Alignment"
+    },
+    {
+      "title": "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint",
+      "slug": "ai-powered-culture-fit-for-remote-teams-a-hiring-blueprint",
+      "description": "# AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint  \n\nIn today\u2019s remote\u2011first world, hiring managers need more than intuition to gauge whet...",
+      "pub_date": "2026-12-24",
+      "tags": [],
+      "keywords": [
+        "AI-powered hiring",
+        "interview intelligence",
+        "remote team culture fit",
+        "smart hiring tools",
+        "candidate screening automation"
+      ],
+      "word_count": 1257,
+      "filepath": "content/posts/2026-12-24-ai-powered-culture-fit-for-remote-teams-a-hiring-blueprint.md",
+      "topic": "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint"
     }
   ],
   "topics_used": [
@@ -9011,8 +9028,9 @@
     "AI for Technical Hiring: Boosting Engineer Quality & Speed",
     "AI Competency Assessment: Boost Mid\u2011Size Hiring",
     "AI Hiring for Knowledge Workers: Measuring Cognitive Fit",
-    "AI Hiring for Product Roadmap Alignment"
+    "AI Hiring for Product Roadmap Alignment",
+    "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint"
   ],
-  "last_updated": "2026-12-23",
-  "total_posts": 504
+  "last_updated": "2026-12-24",
+  "total_posts": 505
 }
