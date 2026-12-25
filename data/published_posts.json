@@ -8539,6 +8539,23 @@
       "word_count": 1185,
       "filepath": "content/posts/2026-12-24-ai-recruiter-efficiency-tools-balancing-workloads.md",
       "topic": "AI Recruiter Efficiency Tools: Balancing Workloads"
+    },
+    {
+      "title": "Machine Learning Hiring: Building Adaptive Talent Pipelines",
+      "slug": "machine-learning-hiring-building-adaptive-talent-pipelines",
+      "description": "# Machine Learning Hiring: Building Adaptive Talent Pipelines  \n\nIn today\u2019s hyper\u2011competitive talent market, recruiters need more than a static checkl...",
+      "pub_date": "2026-12-25",
+      "tags": [],
+      "keywords": [
+        "machine learning hiring",
+        "recruitment analytics",
+        "hiring automation",
+        "adaptive hiring pipeline",
+        "talent pipeline optimization"
+      ],
+      "word_count": 1265,
+      "filepath": "content/posts/2026-12-25-machine-learning-hiring-building-adaptive-talent-pipelines.md",
+      "topic": "Machine Learning Hiring: Building Adaptive Talent Pipelines"
     }
   ],
   "topics_used": [
@@ -9047,8 +9064,9 @@
     "AI Hiring for Knowledge Workers: Measuring Cognitive Fit",
     "AI Hiring for Product Roadmap Alignment",
     "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint",
-    "AI Recruiter Efficiency Tools: Balancing Workloads"
+    "AI Recruiter Efficiency Tools: Balancing Workloads",
+    "Machine Learning Hiring: Building Adaptive Talent Pipelines"
   ],
-  "last_updated": "2026-12-24",
-  "total_posts": 506
+  "last_updated": "2026-12-25",
+  "total_posts": 507
 }
