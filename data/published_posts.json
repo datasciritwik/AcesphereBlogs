@@ -8556,6 +8556,23 @@
       "word_count": 1265,
       "filepath": "content/posts/2026-12-25-machine-learning-hiring-building-adaptive-talent-pipelines.md",
       "topic": "Machine Learning Hiring: Building Adaptive Talent Pipelines"
+    },
+    {
+      "title": "Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value",
+      "slug": "softskill-assessment-roi-how-ai-quantifies-hiring-value",
+      "description": "# Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value\n\nHiring managers have always known that soft skills\u2014communication, adaptability, teamwork\u2014...",
+      "pub_date": "2026-12-26",
+      "tags": [],
+      "keywords": [
+        "AI skill testing",
+        "soft-skill assessment ROI",
+        "data-driven hiring decisions",
+        "recruiter productivity",
+        "hiring metrics"
+      ],
+      "word_count": 1276,
+      "filepath": "content/posts/2026-12-26-softskill-assessment-roi-how-ai-quantifies-hiring-value.md",
+      "topic": "Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value"
     }
   ],
   "topics_used": [
@@ -9065,8 +9082,9 @@
     "AI Hiring for Product Roadmap Alignment",
     "AI-Powered Culture Fit for Remote Teams: A Hiring Blueprint",
     "AI Recruiter Efficiency Tools: Balancing Workloads",
-    "Machine Learning Hiring: Building Adaptive Talent Pipelines"
+    "Machine Learning Hiring: Building Adaptive Talent Pipelines",
+    "Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value"
   ],
-  "last_updated": "2026-12-25",
-  "total_posts": 507
+  "last_updated": "2026-12-26",
+  "total_posts": 508
 }
