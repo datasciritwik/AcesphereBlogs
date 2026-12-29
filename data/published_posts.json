@@ -8590,6 +8590,23 @@
       "word_count": 1313,
       "filepath": "content/posts/2026-12-26-ai-driven-recruiter-onboarding-accelerate-new-hire-training.md",
       "topic": "AI-Driven Recruiter Onboarding: Accelerate New Hire Training"
+    },
+    {
+      "title": "AI Hiring for the Gig Economy: Quality Meets Flexibility",
+      "slug": "ai-hiring-for-the-gig-economy-quality-meets-flexibility",
+      "description": "# AI Hiring for the Gig Economy: Quality Meets Flexibility  \n\nFounders and HR leaders building gig\u2011centric platforms face a paradox: they must move fa...",
+      "pub_date": "2026-12-29",
+      "tags": [],
+      "keywords": [
+        "AI hiring",
+        "gig economy hiring",
+        "automated screening",
+        "candidate quality",
+        "flexible workforce"
+      ],
+      "word_count": 1318,
+      "filepath": "content/posts/2026-12-29-ai-hiring-for-the-gig-economy-quality-meets-flexibility.md",
+      "topic": "AI Hiring for the Gig Economy: Quality Meets Flexibility"
     }
   ],
   "topics_used": [
@@ -9101,8 +9118,9 @@
     "AI Recruiter Efficiency Tools: Balancing Workloads",
     "Machine Learning Hiring: Building Adaptive Talent Pipelines",
     "Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value",
-    "AI-Driven Recruiter Onboarding: Accelerate New Hire Training"
+    "AI-Driven Recruiter Onboarding: Accelerate New Hire Training",
+    "AI Hiring for the Gig Economy: Quality Meets Flexibility"
   ],
-  "last_updated": "2026-12-26",
-  "total_posts": 509
+  "last_updated": "2026-12-29",
+  "total_posts": 510
 }
