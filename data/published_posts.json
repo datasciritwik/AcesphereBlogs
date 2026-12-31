@@ -8607,6 +8607,23 @@
       "word_count": 1318,
       "filepath": "content/posts/2026-12-29-ai-hiring-for-the-gig-economy-quality-meets-flexibility.md",
       "topic": "AI Hiring for the Gig Economy: Quality Meets Flexibility"
+    },
+    {
+      "title": "AI\u2011Backed Onboarding Analytics: From Test to Success",
+      "slug": "aibacked-onboarding-analytics-from-test-to-success",
+      "description": "# AI\u2011Backed Onboarding Analytics: From Test to Success  \n\nIn today\u2019s fast\u2011moving talent market, **HR teams and recruiters need more than gut instinct*...",
+      "pub_date": "2026-12-31",
+      "tags": [],
+      "keywords": [
+        "AI onboarding analytics",
+        "pre-hire testing",
+        "new hire success metrics",
+        "data-driven onboarding",
+        "AI hiring metrics"
+      ],
+      "word_count": 1372,
+      "filepath": "content/posts/2026-12-31-aibacked-onboarding-analytics-from-test-to-success.md",
+      "topic": "AI\u2011Backed Onboarding Analytics: From Test to Success"
     }
   ],
   "topics_used": [
@@ -9119,8 +9136,9 @@
     "Machine Learning Hiring: Building Adaptive Talent Pipelines",
     "Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value",
     "AI-Driven Recruiter Onboarding: Accelerate New Hire Training",
-    "AI Hiring for the Gig Economy: Quality Meets Flexibility"
+    "AI Hiring for the Gig Economy: Quality Meets Flexibility",
+    "AI\u2011Backed Onboarding Analytics: From Test to Success"
   ],
-  "last_updated": "2026-12-29",
-  "total_posts": 510
+  "last_updated": "2026-12-31",
+  "total_posts": 511
 }
