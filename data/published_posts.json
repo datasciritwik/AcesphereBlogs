@@ -8624,6 +8624,23 @@
       "word_count": 1372,
       "filepath": "content/posts/2026-12-31-aibacked-onboarding-analytics-from-test-to-success.md",
       "topic": "AI\u2011Backed Onboarding Analytics: From Test to Success"
+    },
+    {
+      "title": "AI Hiring Funnel Optimization for Fast\u2011Growing Startups",
+      "slug": "ai-hiring-funnel-optimization-for-fastgrowing-startups",
+      "description": "# AI Hiring Funnel Optimization for Fast\u2011Growing Startups  \n\nScaling a startup means hiring at breakneck speed while preserving quality. This playbook...",
+      "pub_date": "2027-01-01",
+      "tags": [],
+      "keywords": [
+        "hiring funnel optimization",
+        "AI hiring",
+        "streamlined recruitment",
+        "recruiter productivity",
+        "future of hiring"
+      ],
+      "word_count": 1440,
+      "filepath": "content/posts/2027-01-01-ai-hiring-funnel-optimization-for-fastgrowing-startups.md",
+      "topic": "AI Hiring Funnel Optimization for Fast\u2011Growing Startups"
     }
   ],
   "topics_used": [
@@ -9137,8 +9154,9 @@
     "Soft\u2011Skill Assessment ROI: How AI Quantifies Hiring Value",
     "AI-Driven Recruiter Onboarding: Accelerate New Hire Training",
     "AI Hiring for the Gig Economy: Quality Meets Flexibility",
-    "AI\u2011Backed Onboarding Analytics: From Test to Success"
+    "AI\u2011Backed Onboarding Analytics: From Test to Success",
+    "AI Hiring Funnel Optimization for Fast\u2011Growing Startups"
   ],
-  "last_updated": "2026-12-31",
-  "total_posts": 511
+  "last_updated": "2027-01-01",
+  "total_posts": 512
 }
