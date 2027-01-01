@@ -8641,6 +8641,23 @@
       "word_count": 1440,
       "filepath": "content/posts/2027-01-01-ai-hiring-funnel-optimization-for-fastgrowing-startups.md",
       "topic": "AI Hiring Funnel Optimization for Fast\u2011Growing Startups"
+    },
+    {
+      "title": "AI-Powered Onboarding Analytics to Cut First\u2011Week Attrition",
+      "slug": "ai-powered-onboarding-analytics-to-cut-firstweek-attrition",
+      "description": "# AI-Powered Onboarding Analytics to Cut First\u2011Week Attrition  \n\nNew hires who leave within their first week cost time, money, and momentum\u2014yet many o...",
+      "pub_date": "2027-01-01",
+      "tags": [],
+      "keywords": [
+        "AI-powered hiring",
+        "onboarding analytics",
+        "first-week attrition",
+        "hiring automation",
+        "recruiter productivity"
+      ],
+      "word_count": 1179,
+      "filepath": "content/posts/2027-01-01-ai-powered-onboarding-analytics-to-cut-firstweek-attrition.md",
+      "topic": "AI-Powered Onboarding Analytics to Cut First\u2011Week Attrition"
     }
   ],
   "topics_used": [
@@ -9155,8 +9172,9 @@
     "AI-Driven Recruiter Onboarding: Accelerate New Hire Training",
     "AI Hiring for the Gig Economy: Quality Meets Flexibility",
     "AI\u2011Backed Onboarding Analytics: From Test to Success",
-    "AI Hiring Funnel Optimization for Fast\u2011Growing Startups"
+    "AI Hiring Funnel Optimization for Fast\u2011Growing Startups",
+    "AI-Powered Onboarding Analytics to Cut First\u2011Week Attrition"
   ],
   "last_updated": "2027-01-01",
-  "total_posts": 512
+  "total_posts": 513
 }
